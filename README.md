@@ -195,7 +195,6 @@ miot-t3pro/
 
 - 硬件拆解与引脚参考：[louliangsheng/daikin-air-sensor](https://github.com/louliangsheng/daikin-air-sensor)
 - 米家 BLE 通信协议栈：[haohaozi328-arch/miot-ble-sdk](https://github.com/haohaozi328-arch/miot-ble-sdk)
-- 结构与文档参考：[jim7899/daikin-ss006](https://github.com/jim7899/daikin-ss006)
 
 ## 免责声明
 
