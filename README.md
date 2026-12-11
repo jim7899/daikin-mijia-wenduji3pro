@@ -33,8 +33,6 @@
   <tr>
     <td align="center"><img src="docs/images/zhuyie.jpg" width="260" alt="米家 App 设备主页"><br><sub>米家 App 设备主页（CO₂ / 温度 / 湿度）</sub></td>
     <td align="center"><img src="docs/images/lishishuju.jpg" width="260" alt="米家 App 历史数据"><br><sub>米家 App 历史数据曲线</sub></td>
-  </tr>
-  <tr>
     <td align="center" colspan="2"><img src="docs/images/wangye.jpg" width="360" alt="热点校准网页"><br><sub>内置热点校准网页（温度 / 湿度 / CO₂ 的 offset 与 mul 修正）</sub></td>
   </tr>
 </table>
