@@ -1,7 +1,7 @@
 # 大金空气传感器接入米家 App —— 温湿度计 3 Pro 固件（通过网页校准传感器数据）
 
 [![License: Non-Commercial](https://img.shields.io/badge/license-Non--Commercial-blue)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/jim7899/miot-t3pro)](https://github.com/jim7899/miot-t3pro/releases)
+[![Release](https://img.shields.io/github/v/release/jim7899/daikin-mijia-wenduji3pro)](https://github.com/jim7899/daikin-mijia-wenduji3pro/releases)
 [![Platform](https://img.shields.io/badge/platform-ESP32--WROOM--32-lightgrey)](esp32/t3pro_adv/README.md)
 
 将大金空调配套空气传感器（BRY88AB151K，主控为经典 ESP32-WROOM-32）刷入本固件后，可通过米家 BLE 协议接入米家 App。设备会被识别为「米家智能温湿度计 3 Pro」（`MJWSD07MMC`，PID `0x9AB9`），并使用板载传感器上报温度、湿度、CO₂ 与电量数据。
@@ -56,7 +56,7 @@ I²C 总线使用 GPIO 开漏位敲（bit-bang），约 100 kHz；HDC1080 上电
 ## 最简单的使用方法
 
 1. **下载 AI 助手**：安装 [TRAE](https://www.trae.cn) 等可以读取代码仓库的 AI 编程助手（Cursor、Claude Code 等同类工具也可以）。
-2. **把项目地址发给它**：`https://github.com/jim7899/miot-t3pro`
+2. **把项目地址发给它**：`https://github.com/jim7899/daikin-mijia-wenduji3pro`
 3. **让它总结使用方法**：请 AI 助手阅读本项目，整理出硬件接线、编译环境、烧录步骤和米家配对流程。
 4. **烧录到空气传感器**：按 AI 助手给出的步骤操作，把固件上传到你的大金空气传感器中。
 
@@ -68,8 +68,8 @@ I²C 总线使用 GPIO 开漏位敲（bit-bang），约 100 kHz；HDC1080 上电
 **方式：原生 ESP-IDF（已在 v5.5.6 验证，兼容 v6.0）**
 
 ```bash
-git clone https://github.com/jim7899/miot-t3pro.git
-cd miot-t3pro/esp32/t3pro_adv
+git clone https://github.com/jim7899/daikin-mijia-wenduji3pro.git
+cd daikin-mijia-wenduji3pro/esp32/t3pro_adv
 idf.py set-target esp32   # 首次执行
 idf.py build
 idf.py -p COMx flash monitor
@@ -77,7 +77,7 @@ idf.py -p COMx flash monitor
 
 **使用 Release 中的预编译固件**
 
-到 [Releases](https://github.com/jim7899/miot-t3pro/releases) 下载三个 bin 文件，按下表偏移烧录（板子无自动复位时，需先短接 GPIO0 上电进入下载模式，烧完手动断电重启）：
+到 [Releases](https://github.com/jim7899/daikin-mijia-wenduji3pro/releases) 下载三个 bin 文件，按下表偏移烧录（板子无自动复位时，需先短接 GPIO0 上电进入下载模式，烧完手动断电重启）：
 
 | 文件 | 烧录偏移 |
 |---|---|
@@ -179,7 +179,7 @@ spec pushed (26.1C / 58% / 480ppm / batt 90%)
 ## 项目结构
 
 ```text
-miot-t3pro/
+daikin-mijia-wenduji3pro/
 ├── esp32/t3pro_adv/        # ESP32 固件、传感器驱动、校准与热点门户、构建配置
 ├── include/miot_ble/       # 米家 BLE 协议栈头文件
 ├── src/                    # 米家认证、加密、广播和属性实现
