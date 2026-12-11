@@ -2,7 +2,7 @@
 
 [![License: Non-Commercial](https://img.shields.io/badge/license-Non--Commercial-blue)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/jim7899/daikin-mijia-wenduji3pro)](https://github.com/jim7899/daikin-mijia-wenduji3pro/releases)
-[![Platform](https://img.shields.io/badge/platform-ESP32--WROOM--32-lightgrey)](esp32/t3pro_adv/README.md)
+[![Platform](https://img.shields.io/badge/platform-ESP32--WROOM--32-lightgrey)](esp32/t3pro_adv/)
 
 将大金空调配套空气传感器（BRY88AB151K，主控为经典 ESP32-WROOM-32）刷入本固件后，可通过米家 BLE 协议接入米家 App。设备会被识别为「米家智能温湿度计 3 Pro」（`MJWSD07MMC`，PID `0x9AB9`），并使用板载传感器上报温度、湿度、CO₂ 与电量数据。
 
