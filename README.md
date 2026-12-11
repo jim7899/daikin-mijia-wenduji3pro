@@ -1,4 +1,4 @@
-# 大金空气传感器接入米家 App —— 温湿度计 3 Pro 固件
+# 大金空气传感器接入米家 App —— 温湿度计 3 Pro 固件（通过网页校准传感器数据）
 
 [![License: Non-Commercial](https://img.shields.io/badge/license-Non--Commercial-blue)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/jim7899/miot-t3pro)](https://github.com/jim7899/miot-t3pro/releases)
@@ -91,10 +91,10 @@ idf.py -p COMx flash monitor
 
 ## 米家添加步骤
 
-1. 烧录并启动固件，串口出现 `host synced ... bound=0`（未绑定，等待米家添加）后，设备开始发送身份广播。
+1. 烧录并启动固件，设备开始发送身份广播。
 2. 打开米家 App，点击右上角 **+**，进入添加设备页面。
 3. 在附近设备中选择「米家智能温湿度计 3 Pro」（`MJWSD07MMC`），按提示完成绑定。本固件设备平时即可连接（常广播），**无需按键**；注意不要短按面板键，那会关闭蓝牙并切到热点校准模式。
-4. 绑定成功后，串口依次出现 `REGISTER: did stored` → `bound=1` → `*** session established ***`，温度、湿度、CO₂ 数据通过加密 MiBeacon 上报。
+4. 绑定成功后，温度、湿度、CO₂ 数据通过加密 MiBeacon 上报。
 5. 需要换绑或重新配对时，长按面板键约 5 秒，设备清除米家绑定身份（保留校准参数）并重启，广播回到未注册态，即可重新添加。
 
 ## 热点校准门户（数值修正）
