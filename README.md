@@ -186,10 +186,10 @@ miot-t3pro/
 ├── include/miot_ble/       # 米家 BLE 协议栈头文件
 ├── src/                    # 米家认证、加密、广播和属性实现
 ├── port/esp32/             # ESP32 平台移植层
-└── docs/images/            # 文档图片（App 截图与捐助收款码）
+└── docs/images/            # 文档图片（App 截图）
 ```
 
-更多实现细节与协议说明请查看[固件说明](esp32/t3pro_adv/README.md)。
+
 
 ## 参考与致谢
 
